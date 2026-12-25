@@ -29,7 +29,7 @@ export default function App() {
                 type="text"
                 ref={inputRef}
                 placeholder="Code"
-                className="border-2 border-gray-700 w-50 h-10 rounded-2xl bg-gray-800 text-center justify-self-center text-white"
+                className="border-2 border-gray-700 w-50 h-10 rounded-2xl bg-gray-800 text-center justify-self-center text-white pr-4 pl-4"
               />
               <button
                 onClick={accessCode}
@@ -56,7 +56,7 @@ export default function App() {
                   className="list-decimal space-y-4 text-start wrap-anywhere"
                 >
                   <li>
-                    On Nathan's shelf: How many words are on the cover of the
+                    On Nathan's shelf: How many letters are on the cover of the
                     book that inspired a popular video game?
                   </li>
                   <li>
@@ -74,13 +74,14 @@ export default function App() {
                   </li>
                   <li>
                     What is the first and last name of the newly-signed Chicago
-                    Bears Defensive Player who once said that he wears orange
-                    sleeves so his daughter can spot him on TV?
+                    Bears Defensive Player who once clarified that he wears
+                    brightly-colored sleeves during games so his daughter can
+                    spot him on TV?
                   </li>
                   <li>How much did dad weigh on May 29th?</li>
                   <li>What page am I on in "Game AI Uncovered"</li>
                   <li>
-                    In all of K-12, what is the last name of my favorite
+                    From all of K-12: What is the last name of my favorite
                     teacher?
                   </li>
                   <li>
@@ -90,7 +91,8 @@ export default function App() {
                   <li>
                     What computer architecture method, efficient due to storing
                     instructions and data in the same memory, was developed in
-                    1945 and is almostly exlusively used today?
+                    1945 and is almostly exlusively by general-purpose computing
+                    devices today?
                   </li>
                 </ol>
               </div>
