@@ -2,14 +2,14 @@ import { useState, useRef } from "react";
 import Confetti from "react-confetti";
 import "./App.css";
 
-const correctCode = import.meta.env.VITE_CODE_TO_ENTER;
+const environment = import.meta.env;
 
 export default function App() {
   const inputRef = useRef("");
   const [showCode, setShowCode] = useState(false);
 
   const accessCode = () => {
-    if (inputRef.current.value === correctCode) {
+    if (inputRef.current.value === environment.VITE_CODE_TO_ENTER) {
       console.log("Correct!");
       setShowCode(true);
     } else {
